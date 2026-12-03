@@ -1,0 +1,15 @@
+SUMMER QUEST - mapa con ubicacion en tiempo real
+
+ARCHIVOS: index.html (pagina), style.css (estilos), app.js (logica). Mantenlos en la misma carpeta.
+
+COMO USARLO
+1) En computadora (prueba): abre una terminal en esta carpeta y ejecuta
+     python -m http.server 8000
+   luego entra a http://localhost:8000  (localhost si permite pedir GPS).
+2) En celular (para jugar de verdad): el GPS SOLO funciona con https.
+   Sube la carpeta a Netlify Drop (app.netlify.com/drop), GitHub Pages o Vercel
+   y abre el enlace https desde tu celular. Acepta el permiso de ubicacion.
+   Si abres index.html directo desde archivos, el GPS puede no funcionar.
+3) Sin GPS: pulsa "Probar sin GPS" y camina con flechas o WASD.
+
+Necesita internet (mapa, lugares y fuentes).

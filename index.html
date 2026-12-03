@@ -1,0 +1,10 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>SUMMER QUEST · Mapa real sin key</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"></head><body>
+<p class="note">Camina con tu GPS o con las flechas/WASD y captura criaturas veraniegas cerca de ti. Lugares reales de tu zona. Necesita internet. Desde las 18:00 la interfaz se vuelve azul.</p><div class="tm">🕒 <input type="range" min="0" max="23" id="sl" oninput="setH(this.value)"><b id="hl"></b><button onclick="realH()">Hora real</button></div>
+<div class="ph" id="ph"><div class="bg bgd"></div><div class="bg bgn"></div><svg class="wv" viewBox="0 0 800 100" preserveAspectRatio="none"><path d="M0 40Q100 5 200 40T400 40T600 40T800 40V100H0Z"/></svg><svg class="wv b" viewBox="0 0 800 100" preserveAspectRatio="none"><path d="M0 40Q100 5 200 40T400 40T600 40T800 40V100H0Z"/></svg><div id="gm"></div><div id="gt"></div><div class="scr" id="scr"></div>
+<nav><div class="pill" id="nav"></div><button class="fab" onclick="go('battle')">⚔️</button></nav></div>
+<script src="app.js"></script></body></html>
